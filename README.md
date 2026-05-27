@@ -6,6 +6,10 @@ The purpose of this repository is not to build production-ready applications, bu
 
 ---
 
+Replace your **“What I’m Exploring”** section with this updated version:
+
+---
+
 # What I’m Exploring
 
 This repository contains implementations and experiments around:
@@ -15,10 +19,17 @@ This repository contains implementations and experiments around:
 * Reflection & Self-Correction Loops
 * Multi-Agent Systems
 * Supervisor Architectures
-* Human-in-the-Loop Workflows
+* Human-in-the-Loop (HITL) Workflows
 * Tool Calling
 * State Management
 * Scratchpads & Memory
+* Long-Term Memory Architectures
+* Persistence
+* Durable Execution
+* Fault Tolerance
+* Event Streaming
+* Interrupts & Resumable Workflows
+* Time Travel & State Replay
 * Conditional Routing
 * Autonomous Agent Loops
 * Subgraphs & Modular Graph Design
@@ -26,6 +37,7 @@ This repository contains implementations and experiments around:
 * Structured Agent State using TypedDict / Pydantic
 
 ---
+
 
 # Purpose
 
