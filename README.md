@@ -162,6 +162,37 @@ Retry OR Finalize
 ├── .gitignore
 └── README.md
 ```
+## 4. Plan-and-Execute Agent with Human-in-the-Loop (HITL)
+
+Implemented:
+- LLM-powered planning
+- dynamic task generation
+- sequential task execution
+- human approval checkpoints
+- graph interrupts
+- workflow resumption
+- checkpointing
+- state persistence
+- conditional routing
+- execution logging
+
+Flow:
+
+```text
+Planner
+   ↓
+Executor
+   ↓
+Approval Check
+
+  ↙       ↘
+
+Continue  Human Review
+              ↓
+           Resume
+              ↓
+           Executor
+```
 
 As I continue learning, this repository will evolve with:
 - new architectures
